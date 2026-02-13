@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pink Heaven WiFi</title>
+
+  <style>
+    :root{
+      --bg: #fff1f5;
+      --card: #ffffff;
+      --text: #4a044e;
+      --muted: #9d174d;
+      --border: #fbcfe8;
+      --primary: #ec4899;
+      --primary-hover: #db2777;
+      --radius: 16px;
+      --shadow: 0 12px 30px rgba(236,72,153,0.25);
+    }
+
+    *{ box-sizing: border-box; }
+
+    body{
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background:
+        radial-gradient(900px 500px at 20% 10%, #fbcfe8, transparent 60%),
+        radial-gradient(800px 500px at 80% 20%, #f9a8d4, transparent 60%),
+        var(--bg);
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      color: var(--text);
+    }
+
+    .wrap{
+      width: min(960px, 100%);
+      display: grid;
+      gap: 18px;
+    }
+
+    @media (min-width: 900px){
+      .wrap{
+        grid-template-columns: 1.2fr 0.8fr;
+      }
+    }
+
+    .card{
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .header{
+      padding: 22px;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo{
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: #fce7f3;
+      display: grid;
+      place-items: center;
+      font-size: 24px;
+    }
+
+    h1{
+      margin: 0;
+      font-size: 22px;
+    }
+
+    .subtitle{
+      margin: 4px 0 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .content{
+      padding: 24px;
+    }
+
+    .hint{
+      font-size: 14px;
+      margin-bottom: 14px;
+      color: var(--muted);
+    }
+
+    label{
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .inputrow{
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    @media (max-width: 420px){
+      .inputrow{
+        grid-template-columns: 1fr;
+      }
+    }
+
+    input{
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      font-size: 16px;
+    }
+
+    input:focus{
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(236,72,153,0.25);
+    }
+
+    button{
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    button:hover{
+      background: var(--primary-hover);
+    }
+
+    .small{
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    .pills{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .pill{
+      font-size: 12px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: #fce7f3;
+      border: 1px solid var(--border);
+    }
+
+    .rules{
+      padding: 24px;
+    }
+
+    .rules h2{
+      margin-top: 0;
+      font-size: 16px;
+    }
+
+    .rules ul{
+      padding-left: 18px;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .note{
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px dashed #f9a8d4;
+      background: #fff5f7;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .footer{
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <!-- LOGIN CARD -->
+    <div class="card">
+      <div class="header">
+        <div class="logo">🌸</div>
+        <div>
+          <h1>Pink Heaven WiFi</h1>
+          <div class="subtitle">Please enter your Wi-Fi access code</div>
+        </div>
+      </div>
+
+      <div class="content">
+        <p class="hint">
+          Enjoy <strong>3 hours of internet access</strong> after login.
+        </p>
+
+        <label>Wi-Fi Code</label>
+        <div class="inputrow">
+          <input type="text" placeholder="Enter voucher code">
+          <button>Connect</button>
+        </div>
+
+        <div class="small">
+          Ask our staff for a Wi-Fi code 💗
+        </div>
+
+        <div class="pills">
+          <div class="pill">⏱ 3-Hour Access</div>
+          <div class="pill">📱 Mobile Friendly</div>
+          <div class="pill">☕ Cafe WiFi</div>
+        </div>
+
+        <div class="footer">
+          By connecting, you agree to follow Pink Heaven’s Wi-Fi rules.
+        </div>
+      </div>
+    </div>
+
+    <!-- RULES CARD -->
+    <div class="card rules">
+      <h2>House Rules</h2>
+      <ul>
+        <li>One code per device</li>
+        <li>No illegal or harmful activity</li>
+        <li>Streaming may be limited during busy hours</li>
+        <li>Respect other guests’ experience</li>
+      </ul>
+
+      <div class="note">
+        If the login page doesn’t appear, open your browser and visit
+        <strong>neverssl.com</strong>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
